@@ -3,6 +3,8 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import MagneticButton from "./MagneticButton";
 
+// add comment
+
 // 1. Defined Links - Ensure IDs match your sections in App.jsx
 const menuItems = [
   { name: "Home", href: "#home", src: "/M1.png" },
